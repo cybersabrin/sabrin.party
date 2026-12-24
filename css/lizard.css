@@ -1,0 +1,38 @@
+@font-face {
+    font-family: 'ANK24';
+    src: url('/fonts/ANK24.woff2') format("woff2"), url('/fonts/ANK24.woff') format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap
+}
+
+* {
+    font-family: 'ANK24';
+    background-image: url('/assets/img/whitegrain.gif');
+}
+main {
+    display: flex;
+    flex-direction: row;
+}
+section {
+    width: 550px;
+}
+
+section, header {
+    padding-left: 30px;
+}
+
+#lizard {
+    float: left;
+    shape-outside: url('/assets/img/lizard.webp');
+    shape-margin: 30px;
+}
+
+img {
+    display: inline;
+}
+
+em {
+    font-size: xx-large;
+    color: orangered;
+}

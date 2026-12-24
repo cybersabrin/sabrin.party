@@ -1,0 +1,84 @@
+body {
+    background-image: url(https://i.gifer.com/7wsF.gif);
+    background-size: 640px 705px
+}
+
+main {
+    background-image: url(https://i.postimg.cc/TPPZywRZ/computer.png);
+    background-size: contain;
+    width: 660px;
+    height: 460px;
+    margin: 0 auto;
+    margin-top: 130px
+}
+
+.snail {
+    position: absolute;
+    margin-top: -410px;
+    margin-left: 300px;
+    height: 250px;
+    width: auto
+}
+
+.speechbubble {
+    color: #ff0;
+    font-style: italic;
+    font-family: Arial;
+    font-weight: bolder;
+    max-width: fit-content;
+    line-height: 0;
+    text-align: center;
+    margin-top: -30px;
+    position: absolute;
+    margin-left: 40px;
+    --b: .7em;
+    --h: .3em;
+    --c: red;
+    padding: 1em;
+    border-radius: 1.2em;
+    border-bottom-right-radius: 0;
+    clip-path: polygon(100% 0, 0 0, 0 100%, calc(100% - var(--b)) 100%, calc(100% + var(--h)) calc(100% + var(--h)), 100% calc(100% - var(--b)));
+    background: var(--c);
+    border-image: conic-gradient(var(--c) 0 0) 0 999 999 0/0 calc(var(--h) + var(--b)) calc(var(--h) + var(--b)) 0/0 var(--h) var(--h) 0
+}
+
+html {
+    scrollbar-color: transparent transparent
+}
+
+aside {
+    width: 140px;
+    height: 320px;
+    margin-left: 400px;
+    padding: 15px;
+    border-radius: 20px;
+    overflow: scroll;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.frame {
+    background-color: #fff;
+    width: 227px;
+    height: 179px;
+    margin-top: -250px;
+    margin-left: 145px;
+    border-radius: 10px
+}
+
+.yellow {
+    background-color: #ffd9004d
+}
+
+a {
+    color: red;
+    font-weight: 700;
+    text-shadow: 2px 2px 3px #fff;
+    font-style: normal
+}
+
+a:hover {
+    color: blue;
+    font-weight: 700;
+    font-style: italic;
+    text-shadow: 2px 2px 3px #fff
+}

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet href="/css/feed.xsl" type="text/xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+
+<channel>
+<atom:link href="https://sabrin.party/feed.xml" rel="self" type="application/rss+xml" />
+<title>sabrin.party</title>
+<link>https://sabrin.party</link>
+<description>sabrin.party updates</description>
+
+<item>
+<title>song of the week*</title>
+<description>
+<![CDATA[
+    <p>Cevapsız Sorular by maNga, from their album Şehr-i Hüzün. a friend showed me this song a long time ago and i have been listening to it on repeat.</p><img src="https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fgenius.com%2FManga-cevapsz-sorular-lyrics&opi=89978449">
+]]></description>
+<pubDate>9 Dec 2026 21:40:06 EST</pubDate>
+<link>https://sabrin.party/</link>
+<category>music</category>
+</item>
+
+<item>
+<title>new page: drive-in</title>
+<description>
+<![CDATA[
+    <p>i made a seperate page to log my entries for the <a href="https://drivein.neocities.org/" target="_blank" rel="noopener noreferrer">digital drive-in</a> film club. this means there will be some overlap with my regular media log page, and that's where the movie links will be, but i don't care about having a couple duplicates. i didn't want to make a tab in my media log page for this, and i had fun desigining this website and making new pages again.</p>
+]]></description>
+<pubDate>26 Nov 2026 13:23:15 EST</pubDate>
+<link>https://sabrin.party/drivein</link>
+<category>pages</category>
+</item>
+
+<item>
+<title>journal post</title>
+<description>
+<![CDATA[
+    <p>i answered 100 questions people are dying to know about the webmaster behind the notorious sabrin.party! read all about it!</p>
+]]></description>
+<pubDate>10 Nov 2026 05:33:33 EST</pubDate>
+<link>https://sabrin.party/journal#111026</link>
+<category>blog</category>
+</item>
+
+<item>
+<title>dream journal update</title>
+<description>
+<![CDATA[
+    <p>had a real interesting dream for once...</p>
+]]></description>
+<pubDate>9 Sep 2026 11:17:44 EST</pubDate>
+<link>https://sabrin.party/dreams</link>
+<category>pages</category>
+</item>
+
+<item>
+<title>new journal post (+birds!)</title>
+<description>
+<![CDATA[
+    <p>recap of the creatures i saw on my trip to florida.</p>
+    <img src="https://sabrin.party/assets/04-blog/2026-fl-pelican.jpg">
+]]></description>
+<pubDate>22 Aug 2026 24:22:01 EST</pubDate>
+<link>https://sabrin.party/journal#082226</link>
+<category>blog</category>
+</item>
+
+<item>
+<title>new journal post</title>
+<description>
+<![CDATA[
+    <p>it's very rambly and all over the place and not really a fun read. just wanted to post a picture of my pet fish, gideon.</p>
+    <img src="https://sabrin.party/assets/04-blog/2026-gideon.webp">
+]]></description>
+<pubDate>2 Aug 2026 14:35:43 EST</pubDate>
+<link>https://sabrin.party/journal#080226</link>
+<category>blog</category>
+</item>
+
+<item>
+<title>youtube shrine update</title>
+<description>
+<![CDATA[
+    <p>added a couple new favorite videos to my youtube shrine.</p>
+]]></description>
+<pubDate>1 Aug 2026 16:37:22 EST</pubDate>
+<link>https://sabrin.party/shrines/youtube</link>
+<category>pages</category>
+</item>
+
+<item>
+<title>bird shrine temporarily closed</title>
+<description>
+<![CDATA[
+    <p>temporarily deleted my bird shrine/gallery page as i figure out how to get melon's awesome <a href="https://melonking.net/free/software/gallery-maker" target="_blank">gallery maker</a> running on my new linux setup.</p>
+]]></description>
+<pubDate>12 Apr 2026 18:16:05 EST</pubDate>
+<link>https://sabrin.party/shrines</link>
+<category>pages</category>
+</item>
+
+<item>
+<title>journal entry</title>
+<description>
+<![CDATA[
+    <p>happy (belated) birthday to me! i am the april fool! in this journal post i mainly talk a little bit about my linux journey and complain about how exhausted i am.</p>
+]]></description>
+<pubDate>03 Apr 2026 01:26:58 EST</pubDate>
+<link>https://sabrin.party/journal#040326</link>
+<category>blog</category>
+</item>
+
+<item>
+<title>journal entry + sotw</title>
+<description>
+<![CDATA[
+    <p>long time no journal entry! it's nothing really all that interesting. more of a sign of life from me since i hadn't updated in a while. been listening to a lot of KNEECAP lately.</p><img src="https://f4.bcbits.com/img/a2365536250_10.jpg">
+]]></description>
+<pubDate>21 Mar 2026 01:26:12 EST</pubDate>
+<link>https://sabrin.party/journal#032126</link>
+<category>blog, music</category>
+</item>
+
+<item>
+<title>bird album update</title>
+<description>
+<![CDATA[
+    <p>uploaded two new photos to the massachusetts bird album</p><img src="https://i.postimg.cc/Qxbb7kBn/birdupdate.jpg">
+]]></description>
+<pubDate>26 Feb 2026 10:35:48 EST</pubDate>
+<link>https://sabrin.party/shrines/birds/</link>
+<category>pages</category>
+</item>
+
+<item>
+<title>youtube shrine updates</title>
+<description>
+<![CDATA[
+    <p>a couple new videos added to my youtube shrine. yootoob hall of fame. been really into this creature guy in all these MILKBLOOD music videos...</p><img src="https://i.postimg.cc/SsLd4pVP/casey.gif">
+]]></description>
+<pubDate>13 Feb 2026 13:21:31 EST</pubDate>
+<link>https://sabrin.party/shrines/youtube</link>
+<category>pages</category>
+</item>
+
+<item>
+<title>song of the week*</title>
+<description>
+<![CDATA[
+    <p>Second Choice by 1LDK. thanks <a href="https://iloveyouindinosaur.org/">jordy</a> for recommending this band to me! i love their sound... check them out on <a href="https://1ldk.bandcamp.com/track/femme-fatale">bandcamp</a>.</p><img src="https://f4.bcbits.com/img/a1391071433_16.jpg">
+]]></description>
+<pubDate>8 Feb 2026 14:35:06 EST</pubDate>
+<link>https://sabrin.party/</link>
+<category>music</category>
+</item>
+
+<item>
+<title>new dream journal entry</title>
+<description>
+<![CDATA[
+    <p>first dream of 2026!</p>
+    <img src="https://i.postimg.cc/YSmKDQCH/dreamjournal.webp">
+]]></description>
+<pubDate>24 Jan 2026 13:12:22 EST</pubDate>
+<link>https://sabrin.party/dreams</link>
+<category>pages</category>
+</item>
+
+<item>
+<title>redesigned a bunch of pages</title>
+<description>
+<![CDATA[
+    <p>i've been refreshing(?) revamping(?) redesigning a bunch of my main pages which you can find over at:</p><ul>
+    <li><a href="https://sabrin.party/journal">sabrin.party/journal</a></li>
+    <li><a href="https://sabrin.party/medialog">sabrin.party/medialog</a></li>
+    <li><a href="https://sabrin.party/about">sabrin.party/about</a></li>
+    <li><a href="https://sabrin.party/sitemap">sabrin.party/sitemap</a></li></ul>
+    <p>i was getting bored with the way they looked. not anymore!</p>
+    <img src="https://i.postimg.cc/N0K7n9jQ/pageredesign.png">
+]]></description>
+<pubDate>23 Jan 2026 21:21:07 EST</pubDate>
+<link>https://sabrin.party/medialog</link>
+<category>pages</category>
+</item>
+
+<item>
+<title>button corkboard is live + sotw</title>
+<description>
+<![CDATA[
+    <p>added some cool new sites to my fresh-lookin' <a href="https://sabrin.party/buttons">button wall</a> which is less of a wall and more of a corkboard now. it's cute.</p><img src="https://i.postimg.cc/595NRH15/newbuttons.png"><p>the new song of the week is <a href="https://www.youtube.com/watch?v=S-OgkNgxm3k" target="_blank">planet of the bass</a> by kyle gordon (feat. dj crazy times & ms. biljana electronica). it's been stuck in my head for the past couple of days. your turn!</p><p>too bad you won't see these changes live til tomorrow because it's wednesday and the party is closed. good night!</p>
+]]></description>
+<pubDate>21 Jan 2026 02:15:57 EST </pubDate>
+<link>https://sabrin.party/buttons</link>
+<category>pages, music</category>
+</item>
+
+<item>
+<title>revamped hxh shrine + website birthday post!</title>
+<description>
+<![CDATA[
+    <p>i've been coping with Stress by revamping my <a href="https://sabrin.party/shrines/hxh">hxh shrine</a> so it looks cooler. to me. not many content changes, it just looks different now.</p><img src="https://i.postimg.cc/CMqKhmyf/hxhupdate.png"><p>i also realized that i missed sabrin.party's birthday! again! quick blog post <a href="http://sabrin.party/journal#011526">here</a></p>
+]]></description>
+<pubDate>15 Jan 2026 19:15:34 EST </pubDate>
+<link>http://sabrin.party/shrines/hxh</link>
+<category>pages, blog</category>
+</item>
+<item>
+<title>song of the week*</title>
+<description><![CDATA[
+    <p>DEVIOUS (خراب) by SADWRIST. stumbled upon this album on <a href="https://sadwrist.bandcamp.com/album/k-thizein">bandcamp</a>. enjoying this sound a lot.</p><img src="https://f4.bcbits.com/img/a2620789857_10.jpg">
+    ]]></description>  
+<pubDate>12 Jan 2026 19:50:36 EST </pubDate>
+<link>http://sabrin.party</link>
+<category>music</category>
+
+</item>
+<item>
+<title>happy new year! my 2025 media wrapped</title>
+<description><![CDATA[
+    <p>take a look at my media wrapped slideshow thang. happy new year 2006! <a href="https://sabrin.party/journal#010126">sabrin.party/journal</a></p><img src="https://sabrin.party/assets/04-blog/2026-mediawrapped01.png">
+    ]]></description>  
+<pubDate>1 Jan 2026 07:13:39 EST</pubDate>
+<link>https://sabrin.party/journal#010126</link>
+<category>blog</category>
+</item>
+</channel>
+</rss>

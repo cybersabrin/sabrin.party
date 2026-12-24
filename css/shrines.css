@@ -1,0 +1,140 @@
+#s-m-t-tooltip,
+body {
+    font-family: 'MS Gothic'
+}
+
+@font-face {
+    font-family: Palatino;
+    src: url('/fonts/Palatino-Roman.woff2') format('woff2'), url('/fonts/Palatino-Roman.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: 'ANK24';
+    src: url("/fonts/ANK24.woff2") format("woff2"), url("/fonts/ANK24.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: 'Dico';
+    src: url('/fonts/Dico.woff2') format('woff2'), url('/fonts/Dico.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap
+}
+
+body {
+    padding-left: 20px;
+    padding-right: 20px;
+    background-image: url('https://i.postimg.cc/fTkc9b32/ray-hennessy-Hk6W46UGWRg-unsplash.png');
+    background-size: cover 100%;
+    background-position: center;
+    padding-top: 30px;
+    font-family: 'ANK24';
+}
+
+
+footer {
+    width: 100%;
+    height: max-content;
+    background-color: white;
+    font-size: small;
+
+}
+
+header {
+    font-family: 'Dico';
+    font-size: 3rem;
+    color: white;
+    text-shadow: -3px 0 #006400, 0 3px #006400, 3px 0 #006400, 0 -3px #006400;
+}
+
+h1 {
+    margin: 0;
+    margin-top: -15px;
+}
+
+.desc {
+    background-color: #ffffff7d;
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: -15px;
+}
+
+.wip {
+    font-weight: bold;
+    background-color: #ffffff7d;
+    margin-top: -10px;
+    border-radius: 20px;
+}
+
+a {
+    color: #006400;
+}
+
+.imgLink {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+.imgLink img {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0px 0px 8px #202b17)
+}
+
+.overlayText {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: blue;
+    font-size: 1.25rem;
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.imgLink:hover .overlayText,
+.imgLink:focus .overlayText {
+    opacity: 1;
+
+}
+
+img {
+    width: 130px !important;
+}
+
+
+html {
+    scrollbar-color: transparent transparent;
+    height: 800px;
+    overflow: hidden;
+}
+
+#s-m-t-tooltip {
+    max-width: 200px;
+    z-index: 5;
+    margin: 24px 14px 7px 12px;
+    padding: 8px;
+    background: linear-gradient(0deg, #92b83c 0, #fff);
+    border: 2px solid #ff7dbe;
+    -moz-border-radius: 3px;
+    -webkit-border-radius: 3px;
+    border-radius: 10px;
+    -moz-box-shadow: 2px 2px 0 turquoise, -1px -1px 0 hsl(0, 0%, 100%);
+    -webkit-box-shadow: 2px 2px 0 turquoise, -1px -1px 0 rgba(255, 255, 255);
+    box-shadow: 0 0 7px turquoise;
+    text-align: center;
+    font-size: small
+}

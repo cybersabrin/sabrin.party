@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang=en>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>media.log</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel=icon type=image/x-icon href="./assets/02-media/fav.ico">
+  <link rel="stylesheet" href="./css/medialog.css" type="text/css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7/jquery.min.js"></script>
+	<script src="/tooltip-jquary.js"></script>
+	<script src="/tooltip.js"></script>
+  <script src="https://melonking.net/scripts/site-closer.js"></script>
+	<script>sc.closedPage = "closed.html";sc.closedDays = ["Wednesday"];shutItDown();</script>
+</head>
+<body>
+  <h2 class="banner">click <button id="fontToggle">here</button> to toggle the font.</h2>
+  <img src="/assets/img/hands.webp" class="hands" alt="hands">
+  <a href="https://tubitv.com/movies/604278/gothic" target="_blank" title="movie of the moment: gothic (1986)"><img src="/assets/02-media/orb.png" class="motm" alt="orb"></a> 
+  <h1 style="user-select: none;">MY UNSERIOUS<br>MEDIA LOG</h1>
+  <h3 style="border: 2px solid black;user-select: none;">a collection of my stream-of-consciousness reactions to the things i read, watch, and play. don't expect much! spoilers everywhere.</h3>
+  <div id="content"></div>
+  <script src="/medialog.js?v=5"></script>
+  <script>
+  document.getElementById("fontToggle").addEventListener("click", function () {
+    document.documentElement.classList.toggle("font-arial");
+  });
+</script>
+</body></html>

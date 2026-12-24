@@ -1,0 +1,156 @@
+.container,
+.tab,
+.title {
+    position: relative
+}
+
+.tab,
+.tabcontent {
+    display: inline-block;
+    vertical-align: top
+}
+
+@font-face {
+    font-family: 'MS PGothic';
+    src: url('fonts/MS-PGothic.woff2') format('woff2'),
+        url('fonts/MS-PGothic.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body::-webkit-scrollbar {
+    display: none
+}
+
+html {
+    scrollbar-color: transparent transparent
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'MS PGothic'
+}
+
+.container {
+    max-width: 900px;
+    height: 720px;
+    margin: 50px auto auto;
+    border: 2px dashed #e49a79;
+    padding: 20px;
+    background-image: url(https://i.postimg.cc/8PJRGKDG/whitegrain.gif);
+    border-radius: 25px
+}
+
+.title {
+    height: 160px;
+    border-radius: 10px 10px 0 0;
+    border: 2px dashed #42858d;
+    padding-left: 160px;
+    padding-right: 160px;
+    background-image: url(https://i.postimg.cc/C5Hjbc1M/cats.webp);
+    background-position: center;
+    opacity: .75
+}
+
+.titlePNG {
+    height: 100px;
+    -webkit-filter: drop-shadow(10px 10px 10px #e5f07b);
+    filter: drop-shadow(10px 10px 10px #e5f07b)
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60pt;
+    line-height: 30px;
+    margin-top: 20px;
+    color: #fff;
+    -webkit-filter: drop-shadow(5px 5px 5px #a87c48);
+    filter: drop-shadow(5px 5px 5px #a87c48)
+}
+
+h2 {
+    margin-top: -5px
+}
+
+p {
+    text-align: justify
+}
+
+.tab {
+    width: 200px;
+    height: 250px;
+    border: 2px dashed #a87c48;
+    border-radius: 10px;
+    padding: 10px
+}
+
+.tab button,
+.tab button.active,
+.tab button:hover {
+    color: #fdfdfd;
+    padding: 3px;
+    width: 170px;
+    height: 26px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    box-sizing: border-box;
+    text-decoration: underline;
+    position: relative;
+    font-weight: 700;
+    text-align: center
+}
+
+.tab button {
+    background-color: #85aceb
+}
+
+.tab button.active,
+.tab button:hover {
+    background-color: #e2ad8d
+}
+
+.tabcontent {
+    position: relative;
+    height: 460px;
+    width: 630px;
+    border: 2px dashed #9999df;
+    overflow: scroll;
+    padding: 20px;
+    margin-left: 220px;
+    margin-top: -460px;
+    border-radius: 10px
+}
+
+.kitty {
+    position: relative;
+    display: block;
+    height: 200px;
+    margin-top: 10px;
+    mix-blend-mode: darken;
+    filter: drop-shadow(8px 0px 10px #a87c48)
+}
+
+.icon {
+    float: left;
+    height: 180px;
+    padding-right: 15px;
+    padding-bottom: 5px;
+    margin-top: 6px
+}
+
+#s-m-t-tooltip {
+    max-width: 150px;
+    z-index: 5;
+    margin: 24px 14px 7px 12px;
+    padding: 8px;
+    background: #a58176;
+    border: 2px dashed #bdd6ff;
+    border-radius: 10px;
+    box-shadow: 0 0 7px #a87c48;
+    font-family: 'MS Gothic';
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+    font-size: small
+}

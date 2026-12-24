@@ -1,0 +1,230 @@
+h2,
+h3 {
+    font-family: DOS;
+    font-weight: lighter;
+    color: #fff
+}
+
+.credit,
+h3 {
+    position: relative
+}
+
+.link,
+.title,
+h2,
+h3 {
+    color: #fff
+}
+
+.tabcontent,
+.top {
+    border-radius: 25px
+}
+
+.tab,
+.top {
+    overflow: hidden
+}
+
+.tab button,
+h2 {
+    text-align: center
+}
+
+@font-face {
+    font-family: 'MS PGothic';
+    src: url('fonts/MS-PGothic.woff2') format('woff2'),
+        url('fonts/MS-PGothic.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body::-webkit-scrollbar {
+    display: none
+}
+
+.title {
+    font-family: DOS;
+    font-size: 38pt;
+    margin-top: -10px;
+    text-shadow: 0 -4px #e18265, 4px 0 #e18265, 0 4px #e18265, -4px 0 #e18265;
+    text-align: left
+}
+
+h3 {
+    z-index: 1;
+    width: 100%
+}
+
+h2 {
+    text-shadow: 0 -2px #e18265, 2px 0 #e18265, 0 2px #e18265, -2px 0 #e18265;
+    font-size: xx-large
+}
+
+*,
+a,
+li,
+p,
+ul {
+    font-family: 'MS PGothic'
+}
+
+a,
+li,
+p,
+ul {
+    width: 98%;
+    text-align: justify
+}
+
+.credit {
+    text-align: right;
+    z-index: 10
+}
+
+.link {
+    font-weight: 700;
+    text-shadow: 0 -2px #12596e, 2px 0 #12596e, 0 2px #12596e, -2px 0 #12596e
+}
+
+* {
+    image-rendering: pixelated;
+    font-size: medium
+}
+
+.top {
+    margin: 40px auto 0;
+    border: 2px dashed #fff;
+    background-image: url(/assets/shrine-bg3/background.png);
+    background-size: cover;
+    width: 900px;
+    height: 150px;
+    padding: 10px 10px 15px 20px;
+    display: block
+}
+
+.wyll {
+    height: 200px;
+    float: right;
+    display: flex;
+    -webkit-filter: drop-shadow(10px 10px 10px #eee1c9);
+    filter: drop-shadow(10px 10px 10px #eee1c9)
+}
+
+.tab {
+    width: 700px;
+    margin: -110px auto 0 340px
+}
+
+.tab button {
+    background-color: inherit;
+    border: none;
+    padding-left: 20px;
+    padding-right: 20px;
+    transition: .3s;
+    height: 80px;
+    width: 30%
+}
+
+.tab button:hover {
+    transform: scale(1.05)
+}
+
+.tabcontent {
+    display: none;
+    margin: 40px auto 50px;
+    padding-left: 40px;
+    padding-right: 50px;
+    padding-top: 10px;
+    width: 840px;
+    border: 2px dashed #12596e;
+    overflow: auto;
+    background-image: url(/assets/shrine-bg3/wood.png);
+    height: 740px
+}
+
+.luebio,
+.lueprofile {
+    height: 200px;
+    border-radius: 25px
+}
+
+.squadimg {
+    width: 100%;
+    margin-top: -160px;
+    z-index: 1;
+    mix-blend-mode: darken
+}
+
+.herenlink,
+.luelink {
+    z-index: 100;
+    font-weight: lighter;
+    font-size: xx-large;
+    font-family: DOS;
+    color: #fff;
+    position: relative
+}
+
+.lueprofile {
+    float: left;
+    padding-right: 10px;
+    position: relative
+}
+
+.luestats {
+    width: 36%;
+    float: right;
+    margin-left: 20px;
+    margin-top: 16px;
+    display: flex
+}
+
+.luebio {
+    float: left;
+    margin-top: 220px;
+    margin-left: -210px;
+    width: 180px;
+    border: 2px dashed #7d9620;
+    padding-left: 11px;
+    padding-right: 11px;
+    position: relative
+}
+
+.luelink {
+    text-shadow: 0 -2px #7d9620, 2px 0 #7d9620, 0 2px #7d9620, -2px 0 #7d9620;
+    margin-left: -290px;
+    top: -520px
+}
+
+.herenlink {
+    text-shadow: 0 -2px #12596e, 2px 0 #12596e, 0 2px #12596e, -2px 0 #12596e;
+    margin-left: -450px;
+    top: -450px
+}
+
+.charmlink {
+    font-family: DOS;
+    font-weight: lighter;
+    color: #fff;
+    text-shadow: 0 -2px #d07472, 2px 0 #d07472, 0 2px #d07472, -2px 0 #d07472;
+    font-size: xx-large;
+    margin-left: 720px;
+    top: -440px;
+    z-index: 200;
+    position: relative
+}
+
+.druidtitle {
+    font-family: DOS;
+    color: #fff;
+    font-size: 70pt;
+    text-shadow: 0 -4px #7ea559, 4px 0 #7ea559, 0 4px #7ea559, -4px 0 #7ea559;
+    z-index: 100;
+    position: relative;
+    top: -160px;
+    float: right;
+    margin-bottom: -1000px
+}
