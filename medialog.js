@@ -15,15 +15,14 @@ $(document).ready(function () {
           : "";
 
         const div = $(`
-          <div class="item">
-            <div class="left">
+          <article>
+            <aside>
               <p class="details">${entry.type || ""}<br>${date}<br><strong>status:</strong><br>${entry.status || ""}</p>
               <img alt="${entry.alt || ""}" class="cover" src="${entry.image || ""}">
-            </div>
-            <a class="titleLink" target="_blank" rel="noopener noreferrer" href="${entry.link || "#"}">${entry.title || ""}</a><br>
+            </aside>
+            <h3><a target="_blank" rel="noopener noreferrer" href="${entry.link || "#"}">${entry.title || ""}</a></h3><br>
             <div class="text">${entry.review || ""}</div>
-
-          </div>
+          </article>
         `);
 
         div.appendTo("#content");
