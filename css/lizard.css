@@ -17,6 +17,12 @@ main {
 section {
     width: 550px;
 }
+footer p {
+    border-top: 2px #679652 solid;
+    width: 550px;
+    padding: 10px;
+    font-family: Arial;
+}
 
 section, header {
     padding-left: 30px;

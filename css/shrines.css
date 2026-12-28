@@ -30,19 +30,19 @@ body {
 body {
     padding-left: 20px;
     padding-right: 20px;
-    background-image: url('https://i.postimg.cc/fTkc9b32/ray-hennessy-Hk6W46UGWRg-unsplash.png');
+    background: url('/assets/img/bg_lain.png') center center / cover no-repeat fixed;
     background-size: cover 100%;
     background-position: center;
     padding-top: 30px;
     font-family: 'ANK24';
+    width: 550px;
 }
 
 
 footer {
-    width: 100%;
     height: max-content;
-    background-color: white;
-    font-size: small;
+    padding: 10px;
+    border-radius: 20px;
 
 }
 
@@ -50,16 +50,20 @@ header {
     font-family: 'Dico';
     font-size: 3rem;
     color: white;
-    text-shadow: -3px 0 #006400, 0 3px #006400, 3px 0 #006400, 0 -3px #006400;
+    text-shadow: -3px 0 #2A7409, 0 3px #2A7409, 3px 0 #2A7409, 0 -3px #2A7409;
 }
 
 h1 {
     margin: 0;
     margin-top: -15px;
+    font-size: 1.8em;
+}
+h2 {
+    background-color: #3A4C88; color: white; font-weight: bold;
 }
 
 .desc {
-    background-color: #ffffff7d;
+    background-color: #f2ffabdd;
     border-radius: 20px;
     padding: 10px;
     margin-top: -15px;
@@ -67,7 +71,9 @@ h1 {
 
 .wip {
     font-weight: bold;
-    background-color: #ffffff7d;
+    background-color: #f2ffabdd;
+    padding: 10px;
+    padding-left: 40px;
     margin-top: -10px;
     border-radius: 20px;
 }
@@ -96,7 +102,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: blue;
+    color: red;
     font-size: 1.25rem;
     font-weight: bold;
     text-decoration: underline;
@@ -119,7 +125,6 @@ img {
 html {
     scrollbar-color: transparent transparent;
     height: 800px;
-    overflow: hidden;
 }
 
 #s-m-t-tooltip {

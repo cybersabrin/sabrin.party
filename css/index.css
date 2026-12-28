@@ -75,7 +75,7 @@ body::-webkit-scrollbar {
     padding: 20px;
     background-image: url(/assets/img/whitegrain.gif);
     z-index: 0;
-    height: 1270px;
+    height: 1290px;
     margin-bottom: 100px;
     margin-left: -70px
 }
@@ -585,7 +585,7 @@ a:hover {
 }
 
 .footer {
-    margin-top: 2px
+    margin-top: 2px;
 }
 
 img {
