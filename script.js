@@ -33,6 +33,7 @@ let authorLink = ""; // Enter your website, social media, etc. Some way for peop
 let postsArray = [
 //[ "posts/2020-11-10-Special-Characters-Example.html", encodeURI( 'Spéci@l "Character\'s" Examp|e' ) ],
 //[ "posts/2020-11-10-My-Third-Post-Example.html" ],
+[ "posts/2026-12-31-media-wrapped-2026.html" ],
 [ "posts/2026-11-17-some-light-pruning.html"],
 [ "posts/2026-11-10-[blog]-one-hundred-questions.html"],
 [ "posts/2026-09-22-jeantrant.html"],
@@ -110,9 +111,9 @@ if ( url.includes("posts/") ) {
 }
 
 //Generate the Header HTML, a series of list items containing links.
-let headerHTML = '<ul> <li><a href="' + relativePath + '/journal.html">Home</a></li>' + 
-'<li><a href="' + relativePath + '/archive.html">Archive</a></li>' +
-'<li><button id="fontToggle">Font</button> </ul>';
+let headerHTML = '<ul> <li><a href="' + relativePath + '/journal.html">home</a></li>' + 
+'<li><a href="' + relativePath + '/archive.html">archive</a></li>' +
+'<li><button id="fontToggle">[Aa]</button> </ul>';
 
 //Generate the Footer HTML, which uses the variables defined in the BASIC INFO section above to list info about the site.
 //Note: feel free to remove the references to Zonelets and Neocities! Just be careful not to delete any necessary HTML closing tags or other syntax.

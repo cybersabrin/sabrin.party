@@ -257,7 +257,7 @@ html.font-arial * {
   background-color: transparent;
   border: none;
   color: blue;
-  font-size: 1em;
+  font-size: .9em;
 }
 
 #fontToggle:hover {
