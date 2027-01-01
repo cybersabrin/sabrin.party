@@ -9,6 +9,17 @@
 <description>sabrin.party updates</description>
 
 <item>
+<title>blog: 2026 media wrapped</title>
+<description>
+<![CDATA[
+    <p>felt lazy this year so i just turned my media wrapped recap into a regular html blog post. sorry no pretty canva graphics this year. i've been feeling uninspired lately.</p>
+]]></description>
+<pubDate>31 Dec 2026 01:58:09 EST</pubDate>
+<link>https://sabrin.party/posts/2026-12-31-media-wrapped-2026.html</link>
+<category>blog</category>
+</item>
+
+<item>
 <title>song of the week*</title>
 <description>
 <![CDATA[
@@ -37,7 +48,7 @@
     <p>i answered 100 questions people are dying to know about the webmaster behind the notorious sabrin.party! read all about it!</p>
 ]]></description>
 <pubDate>10 Nov 2026 05:33:33 EST</pubDate>
-<link>https://sabrin.party/journal#111026</link>
+<link>https://sabrin.party/posts/2026-11-10-[blog]-one-hundred-questions.html</link>
 <category>blog</category>
 </item>
 
@@ -59,7 +70,7 @@
     <p>recap of the creatures i saw on my trip to florida.</p>
 ]]></description>
 <pubDate>22 Aug 2026 24:22:01 EST</pubDate>
-<link>https://sabrin.party/journal#082226</link>
+<link>https://sabrin.party/posts/2026-08-22-birds-of-florida.html</link>
 <category>blog</category>
 </item>
 
@@ -71,7 +82,7 @@
     <img src="https://sabrin.party/assets/04-blog/2026-gideon.webp">
 ]]></description>
 <pubDate>2 Aug 2026 14:35:43 EST</pubDate>
-<link>https://sabrin.party/journal#080226</link>
+<link>https://sabrin.party/posts/2026-08-02-where-did-my-summer-go.html</link>
 <category>blog</category>
 </item>
 
@@ -104,7 +115,7 @@
     <p>happy (belated) birthday to me! i am the april fool! in this journal post i mainly talk a little bit about my linux journey and complain about how exhausted i am.</p>
 ]]></description>
 <pubDate>03 Apr 2026 01:26:58 EST</pubDate>
-<link>https://sabrin.party/journal#040326</link>
+<link>https://sabrin.party/posts/2026-04-02-belated-birthday-blabbering.html</link>
 <category>blog</category>
 </item>
 
@@ -115,7 +126,7 @@
     <p>long time no journal entry! it's nothing really all that interesting. more of a sign of life from me since i hadn't updated in a while. been listening to a lot of KNEECAP lately.</p><img src="https://f4.bcbits.com/img/a2365536250_10.jpg">
 ]]></description>
 <pubDate>21 Mar 2026 01:26:12 EST</pubDate>
-<link>https://sabrin.party/journal#032126</link>
+<link>https://sabrin.party/posts/2026-03-20-linux.html</link>
 <category>blog, music</category>
 </item>
 
@@ -196,7 +207,7 @@
 <title>revamped hxh shrine + website birthday post!</title>
 <description>
 <![CDATA[
-    <p>i've been coping with Stress by revamping my <a href="https://sabrin.party/shrines/hxh">hxh shrine</a> so it looks cooler. to me. not many content changes, it just looks different now.</p><img src="https://i.postimg.cc/CMqKhmyf/hxhupdate.png"><p>i also realized that i missed sabrin.party's birthday! again! quick blog post <a href="http://sabrin.party/journal#011526">here</a></p>
+    <p>i've been coping with Stress by revamping my <a href="https://sabrin.party/shrines/hxh">hxh shrine</a> so it looks cooler. to me. not many content changes, it just looks different now.</p><img src="https://i.postimg.cc/CMqKhmyf/hxhupdate.png"><p>i also realized that i missed sabrin.party's birthday! again! quick blog post <a href="https://sabrin.party/posts/2026-01-15-happy-3rd-birthday-to-sabrin[dot]party.html">here</a></p>
 ]]></description>
 <pubDate>15 Jan 2026 19:15:34 EST </pubDate>
 <link>http://sabrin.party/shrines/hxh</link>
@@ -215,10 +226,10 @@
 <item>
 <title>happy new year! my 2025 media wrapped</title>
 <description><![CDATA[
-    <p>take a look at my media wrapped slideshow thang. happy new year 2006! <a href="https://sabrin.party/journal#010126">sabrin.party/journal</a></p><img src="https://sabrin.party/assets/04-blog/2026-mediawrapped01.png">
+    <p>take a look at my media wrapped slideshow thang. happy new year 2006!</p>
     ]]></description>  
 <pubDate>1 Jan 2026 07:13:39 EST</pubDate>
-<link>https://sabrin.party/journal#010126</link>
+<link>https://sabrin.party/posts/2026-01-01-media-wrapped-2025.html</link>
 <category>blog</category>
 </item>
 </channel>
