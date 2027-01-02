@@ -33,7 +33,8 @@ let authorLink = "https://sabrin.party/"; // Enter your website, social media, e
 let postsArray = [
 //[ "posts/2020-11-10-Special-Characters-Example.html", encodeURI( 'Spéci@l "Character\'s" Examp|e' ) ],
 //[ "posts/2020-11-10-My-Third-Post-Example.html" ],
-[ "posts/2026-12-31-media-wrapped-2026.html" ],
+[ "posts/2027-01-01-happy-new-year.html" ],
+[ "posts/2026-12-31-[blog]-media-wrapped-2026.html" ],
 [ "posts/2026-11-17-some-light-pruning.html"],
 [ "posts/2026-11-10-[blog]-one-hundred-questions.html"],
 [ "posts/2026-09-22-jeantrant.html"],

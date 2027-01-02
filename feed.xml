@@ -9,13 +9,24 @@
 <description>sabrin.party updates</description>
 
 <item>
+<title>(mini)blog: happy new year sugar puppet</title>
+<description>
+<![CDATA[
+    <p>kin lists are funny to me. so i made an aspirational kin list for the new year. may 2027 bring us more penny ha.</p>
+]]></description>
+<pubDate>01 Jan 2027 23:58:09 EST</pubDate>
+<link>https://sabrin.party/posts/2027-01-01-happy-new-year.html</link>
+<category>blog</category>
+</item>
+
+<item>
 <title>blog: 2026 media wrapped</title>
 <description>
 <![CDATA[
     <p>felt lazy this year so i just turned my media wrapped recap into a regular html blog post. sorry no pretty canva graphics this year. i've been feeling uninspired lately.</p>
 ]]></description>
 <pubDate>31 Dec 2026 01:58:09 EST</pubDate>
-<link>https://sabrin.party/posts/2026-12-31-media-wrapped-2026.html</link>
+<link>https://sabrin.party/posts/2026-12-31-[blog]-media-wrapped-2026.html</link>
 <category>blog</category>
 </item>
 
